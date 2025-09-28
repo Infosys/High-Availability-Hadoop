@@ -48,4 +48,12 @@ with read-write access for 'hadoop' user id.
 
 4) This utility requires Python 2.7.5 or above in all the Hadoop cluster nodes
 
+Security
+========
+
+If you discover a security vulnerability in this project, please see our [Security Policy](SECURITY.md) for information on how to report it responsibly.
+
+License
+=======
+
 This code is shared under the MIT License
